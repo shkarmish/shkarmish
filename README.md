@@ -42,7 +42,7 @@ I design the architecture, write and review the code, and test every release. I 
 - Built the Media Manager (folder upload, in-browser resizing, trash with restore, bulk download, video streaming) and the Emails area (Outbox, Inbox, Compose with live preview, templates, form submissions) for Enlorix.
 - Build WordPress and WooCommerce sites and own quality through end-to-end testing on live environments.
 
-**Web Developer, [Maavra Technologies](http://www.maavratech.com/)** · May 2022 to April 2026
+**Web Developer, [Maavra Technologies](http://www.maavratech.com/)** · Nov 2022 to April 2026
 - Designed, built and maintained responsive websites, integrated front-end with back-end systems, and improved performance by optimizing queries, caching and assets.
 
 ## Featured projects
